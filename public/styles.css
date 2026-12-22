@@ -12,3 +12,36 @@
 .site-header .brand img{width:190px;height:auto}.footer-inner .brand img{width:132px;height:auto}.studio-mark img{width:min(390px,90%)}
 @media(max-width:600px){.site-header .brand img{width:126px;height:auto}.footer-inner .brand img{width:114px;height:auto}.studio-mark img{width:min(280px,86%)}}
 @media(max-width:350px){.site-header .brand img{width:112px}.site-header nav{gap:10px}}
+
+
+/* Mervise: restrained typography and frosted glass controls */
+:root{--glass-bg:linear-gradient(155deg,#ffffff1c 0%,#d6e5ed0c 46%,#657b8b18 100%);--glass-border:#dceaf04a;--glass-highlight:#ffffff29}
+.hero h1{font-size:clamp(68px,8.4vw,122px);letter-spacing:-.045em;line-height:.91;margin:27px 0}
+.hero p{font-size:17px;max-width:390px;line-height:1.65}
+.hero-overline,.eyebrow{font-size:10px;font-weight:600;letter-spacing:.12em}
+.hero-overline span{width:5px;height:5px}
+.section h2{font-size:clamp(36px,4.8vw,62px);letter-spacing:-.04em}
+.project h3{font-size:23px}
+.site-header nav{gap:6px;padding:4px;border-radius:50px;border:1px solid #e2ecf024;background:#0e19222c;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 #ffffff10;font-size:13px}
+.site-header nav a{padding:9px 16px;border-radius:30px;transition:background .2s,color .2s}
+.site-header nav a:hover{background:#e7f1f31b;color:var(--paper)}
+.button,.project summary,.back,.scroll-cue{background:var(--glass-bg);border:1px solid var(--glass-border);box-shadow:inset 0 1px 0 var(--glass-highlight),0 8px 24px #0003;backdrop-filter:blur(18px) saturate(120%);-webkit-backdrop-filter:blur(18px) saturate(120%);border-radius:50px;display:inline-flex;align-items:center;justify-content:space-between;gap:18px;transition:background .25s,border-color .25s,box-shadow .25s,transform .25s;color:#f5f7f7}
+.button{padding:9px 10px 9px 22px;font-size:14px;font-weight:600}
+.button:hover,.project summary:hover,.back:hover,.scroll-cue:hover{background:linear-gradient(150deg,#eff9ff30,#819dae24);border-color:#e3f3fc88;box-shadow:inset 0 1px 0 #ffffff38,0 10px 28px #0003;transform:translateY(-1px)}
+.action-icon{display:grid;place-items:center;flex:none;width:34px;height:34px;border:1px solid #e1edf32b;border-radius:50%;background:linear-gradient(140deg,#e5f0f223,#9eb6c009);color:#eaf4f8;transition:transform .2s}
+.action-icon svg{width:20px;height:20px;display:block}
+.project details{border-top:0;padding-top:0}
+.project summary{display:flex;width:100%;padding:7px 8px 7px 15px;font-weight:600}
+.project summary .action-icon{width:28px;height:28px}
+.project summary .action-icon svg{width:17px;height:17px}
+.project details[open] summary .action-icon{transform:rotate(180deg)}
+.project details[open] summary span{transform:rotate(180deg)}
+.back{padding:5px 6px 5px 12px;font-size:11px;gap:9px}
+.back .action-icon{width:25px;height:25px}
+.back .action-icon svg{width:15px;height:15px}
+.scroll-cue{padding:7px 11px 7px 12px;font-size:10px;gap:9px}
+.scroll-cue span{height:9px;width:9px;transform:rotate(45deg);border-right:1.5px solid #d9e8ed;border-bottom:1.5px solid #d9e8ed;background:none;margin:-4px 2px 0}
+@media(max-width:900px){.hero h1{font-size:clamp(65px,10vw,100px)}}
+@media(max-width:600px){.hero h1{font-size:clamp(51px,13.5vw,78px)}.hero p{font-size:15px}.hero-overline,.eyebrow{font-size:9px}.section h2{font-size:clamp(35px,8vw,50px)}.site-header nav{gap:0;padding:3px;font-size:11px}.site-header nav a{padding:8px 9px}.site-header .brand img{width:116px}.button{padding:7px 8px 7px 17px;font-size:13px}.action-icon{width:31px;height:31px}}
+@media(max-width:350px){.site-header nav a{padding:7px 7px}.site-header .brand img{width:106px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}

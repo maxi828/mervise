@@ -1,20 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 130" width="2160" height="390">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 698 130" width="2094" height="390">
  <defs>
- <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
- <stop stop-color="#FBF9F4"/><stop offset="1" stop-color="#E9ECED"/>
- </linearGradient>
- <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0.85" gradientUnits="objectBoundingBox">
- <stop stop-color="#F6F4EF"/><stop offset=".45" stop-color="#C1D8E3"/><stop offset="1" stop-color="#8EAFCA"/>
- </linearGradient>
+  <linearGradient id="ivory" x1="0" y1="21.25" x2="0" y2="103.75" gradientUnits="userSpaceOnUse"><stop stop-color="#FDFBF6"/><stop offset="1" stop-color="#E4EAEE"/></linearGradient>
+  <linearGradient id="sweep" x1="274" y1="68" x2="397" y2="114" gradientUnits="userSpaceOnUse"><stop stop-color="#F0F2F1"/><stop offset=".18" stop-color="#F0F2F1"/><stop offset=".56" stop-color="#C1D8E3"/><stop offset="1" stop-color="#8EAFCA"/></linearGradient>
  </defs>
  <g stroke="url(#ivory)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-   <path d="M22 97 V28 L64 66 L106 28 V97"/>
-   <path d="M210 28 H137 V97 H210 M138 62 H198"/>
-   <path d="M244 97 V28 H289 Q324 28 324 48 Q324 68 290 68 H245"/>
-   <path d="M348 28 L388 97 L428 28"/>
-   <path d="M458 28 V97"/>
-   <path d="M561 34 C550 28 537 25 522 27 C502 28 491 36 491 47 C491 60 507 65 527 69 C550 74 565 79 565 91 C565 106 537 109 520 105 C507 103 496 99 489 95"/>
-   <path d="M676 28 H601 V97 H676 M602 62 H664"/>
+   <path id="letter-m" d="M22 97 V28 L64 66 L106 28 V97"/>
+   <path id="letter-e1" d="M210 28 H137 V97 H210 M138 62 H198"/>
+   <path id="letter-r" d="M244 97 V28 H289 Q324 28 324 48 Q324 68 290 68 H245"/>
+   <path id="letter-v" d="M348 28 L388 97 L428 28"/>
+   <path id="letter-i" d="M458 28 V97"/>
+   <path id="letter-s" d="M559 35 C550 30 537 28 526 28 C506 28 491 34 491 45 C491 55 504 59 526 62.5 C548 66 561 70 561 80 C561 91 546 97 526 97 C515 97 502 95 493 90"/>
+   <path id="letter-e2" d="M676 28 H601 V97 H676 M602 62 H664"/>
  </g>
- <path d="M274 62 C303 70 316 83 342 100 C359 111 378 120 397 114 C379 131 359 125 339 114 C318 102 294 83 274 75 Z" fill="url(#sweep)"/>
+ <path id="rv-sweep" d="M274 61.25 C304 61.25 326 88 349 102 C366 112 383 118 397 111 C379 130 358 125 339 114 C315 100 292 74.75 274 74.75 Z" fill="url(#sweep)"/>
 </svg>
