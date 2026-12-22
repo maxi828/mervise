@@ -45,3 +45,15 @@
 @media(max-width:600px){.hero h1{font-size:clamp(51px,13.5vw,78px)}.hero p{font-size:15px}.hero-overline,.eyebrow{font-size:9px}.section h2{font-size:clamp(35px,8vw,50px)}.site-header nav{gap:0;padding:3px;font-size:11px}.site-header nav a{padding:8px 9px}.site-header .brand img{width:116px}.button{padding:7px 8px 7px 17px;font-size:13px}.action-icon{width:31px;height:31px}}
 @media(max-width:350px){.site-header nav a{padding:7px 7px}.site-header .brand img{width:106px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+/* Approved Mervise identity: layered slate/copper emblem left of the wordmark. */
+.site-header .brand{flex-shrink:0}
+.site-header .brand img{width:220px;height:auto}
+.footer-inner .brand img{width:160px;height:auto}
+.studio-mark img{width:min(280px,84%);height:auto}
+@media(max-width:600px){
+ .site-header .brand img{width:138px;height:auto}
+ .footer-inner .brand img{width:132px;height:auto}
+ .studio-mark img{width:min(220px,75%)}
+}
+@media(max-width:350px){.site-header .brand img{width:112px}}

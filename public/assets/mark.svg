@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="13" fill="#10283A"/>
-<path d="M13 17 L31 46 L49 17" fill="none" stroke="#F3EDE1" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 35 C18 38 25 46 34 50 Q43 54 50 49 Q44 59 33 55 C23 52 17 44 9 40Z" fill="#9CBFD2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Mervise square icon</title><rect width="1024" height="1024" rx="192" fill="#0E1317"/><g transform="translate(-48 328) scale(0.9655)"><g>
+ <path d="M210 332L429 40L616 164L601 179L425 318Q320 319 210 332Z" fill="#24343E"/>
+ <path d="M590 178L756 48L950 334Q850 323 758 319L601 179Z" fill="#763020"/>
+ <path d="M590 178L756 48L950 334L601 179Z" fill="#B44634"/>
+ <path d="M210 332L429 40L616 164L601 179Z" fill="#546A7C"/>
+ </g></g></svg>

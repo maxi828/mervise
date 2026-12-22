@@ -1,16 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 698 130" width="2094" height="390">
- <defs>
-  <linearGradient id="ivory" x1="0" y1="21.25" x2="0" y2="103.75" gradientUnits="userSpaceOnUse"><stop stop-color="#FDFBF6"/><stop offset="1" stop-color="#E4EAEE"/></linearGradient>
-  <linearGradient id="sweep" x1="274" y1="68" x2="397" y2="114" gradientUnits="userSpaceOnUse"><stop stop-color="#F0F2F1"/><stop offset=".18" stop-color="#F0F2F1"/><stop offset=".56" stop-color="#C1D8E3"/><stop offset="1" stop-color="#8EAFCA"/></linearGradient>
- </defs>
- <g stroke="url(#ivory)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-   <path id="letter-m" d="M22 97 V28 L64 66 L106 28 V97"/>
-   <path id="letter-e1" d="M210 28 H137 V97 H210 M138 62 H198"/>
-   <path id="letter-r" d="M244 97 V28 H289 Q324 28 324 48 Q324 68 290 68 H245"/>
-   <path id="letter-v" d="M348 28 L388 97 L428 28"/>
-   <path id="letter-i" d="M458 28 V97"/>
-   <path id="letter-s" d="M559 35 C550 30 537 28 526 28 C506 28 491 34 491 45 C491 55 504 59 526 62.5 C548 66 561 70 561 80 C561 91 546 97 526 97 C515 97 502 95 493 90"/>
-   <path id="letter-e2" d="M676 28 H601 V97 H676 M602 62 H664"/>
- </g>
- <path id="rv-sweep" d="M274 61.25 C304 61.25 326 88 349 102 C366 112 383 118 397 111 C379 130 358 125 339 114 C315 100 292 74.75 274 74.75 Z" fill="url(#sweep)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 340 1010 165"><title>Mervise wordmark</title><g fill="#F3EDE1"><g fill-rule="evenodd">
+<path d="M115 356L194 415L273 356V488H241V418L194 456L146 418V488H115Z"/>
+<path d="M308 356H423L406 385H340V406H410L392 435H340V459H428L411 488H308Z"/>
+<path d="M450 356H526C555 356 576 373 576 399C576 419 562 433 541 437L596 488H549L502 440H483V488H450ZM483 385V414H523C534 414 542 409 542 400C542 390 535 385 523 385Z"/>
+<path d="M584 356H622L669 432L716 356H755L669 488Z"/>
+<path d="M769 356H802V488H769Z"/>
+<path d="M944 356L926 384H882C870 384 864 388 864 395C864 402 871 405 885 408L910 414C936 420 948 431 948 452C948 474 929 488 901 488H823L841 460H897C908 460 914 457 914 450C914 443 907 439 895 436L866 430C842 425 829 414 829 394C829 371 848 356 880 356Z"/>
+<path d="M975 356H1092L1075 385H1007V406H1074L1056 435H1007V459H1095L1078 488H975Z"/>
+</g></g></svg>
