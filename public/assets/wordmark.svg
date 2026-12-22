@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 130" width="2160" height="390">
+ <defs>
+ <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+ <stop stop-color="#FBF9F4"/><stop offset="1" stop-color="#E9ECED"/>
+ </linearGradient>
+ <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0.85" gradientUnits="objectBoundingBox">
+ <stop stop-color="#F6F4EF"/><stop offset=".45" stop-color="#C1D8E3"/><stop offset="1" stop-color="#8EAFCA"/>
+ </linearGradient>
+ </defs>
+ <g stroke="url(#ivory)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <path d="M22 97 V28 L64 66 L106 28 V97"/>
+   <path d="M210 28 H137 V97 H210 M138 62 H198"/>
+   <path d="M244 97 V28 H289 Q324 28 324 48 Q324 68 290 68 H245"/>
+   <path d="M348 28 L388 97 L428 28"/>
+   <path d="M458 28 V97"/>
+   <path d="M561 34 C550 28 537 25 522 27 C502 28 491 36 491 47 C491 60 507 65 527 69 C550 74 565 79 565 91 C565 106 537 109 520 105 C507 103 496 99 489 95"/>
+   <path d="M676 28 H601 V97 H676 M602 62 H664"/>
+ </g>
+ <path d="M274 62 C303 70 316 83 342 100 C359 111 378 120 397 114 C379 131 359 125 339 114 C318 102 294 83 274 75 Z" fill="url(#sweep)"/>
+</svg>
